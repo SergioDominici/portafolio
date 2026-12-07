@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portafolio — Sergio Dominici
 
-## Getting Started
+Portafolio personal de desarrollador web, hecho con Next.js, React, TypeScript, Tailwind CSS y Framer Motion.
 
-First, run the development server:
+## Correr en local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Dónde se edita cada cosa
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Qué | Archivo |
+| --- | --- |
+| Links de contacto (WhatsApp, correo, GitHub, Instagram) | `lib/site.ts` |
+| Proyectos | `lib/projects.ts` (las capturas van en `public/shots/`) |
+| Experiencia | `components/experience.tsx` |
+| Texto "Sobre mí" | `components/about.tsx` |
+| Título y descripción para Google | `app/layout.tsx` |
+| Imagen al compartir el link | `app/opengraph-image.tsx` |
 
-## Learn More
+## Dominio
 
-To learn more about Next.js, take a look at the following resources:
+Por defecto la URL del sitio se toma de Vercel. Si conectas un dominio propio, agrega la variable de entorno `NEXT_PUBLIC_SITE_URL` (por ejemplo `https://tudominio.com`) en Vercel y vuelve a desplegar.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Capturas de proyectos
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `node scripts/shots.mjs` toma capturas con Playwright.
+- `node scripts/optimize.mjs` las convierte a webp.

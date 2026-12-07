@@ -1,8 +1,4 @@
-"use client";
-
-import { motion } from "framer-motion";
-import { EASE } from "@/lib/motion";
-
+// Server component: el hero se ve apenas llega el HTML, sin esperar JavaScript.
 function GitHubIcon() {
   return (
     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
@@ -44,21 +40,8 @@ export function Hero({
       </div>
 
       <div className="relative mx-auto max-w-3xl px-6 pb-14 pt-24 sm:pt-28">
-        {/* Avatar + disponibilidad */}
-        <motion.div
-          initial={{ opacity: 0, y: 14 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: EASE }}
-          className="flex items-center gap-4"
-        >
-          {/* Cambia /avatar.jpg por tu foto (ponla en public/avatar.jpg) */}
-          <img
-            src="/avatar.jpg"
-            alt="Sergio Dominici"
-            width={72}
-            height={72}
-            className="size-[72px] rounded-full object-cover ring-2 ring-accent/70"
-          />
+        {/* Disponibilidad */}
+        <div className="hero-in flex items-center gap-4">
           <a
             href={whatsapp}
             target="_blank"
@@ -71,38 +54,23 @@ export function Hero({
             </span>
             Disponible para trabajar
           </a>
-        </motion.div>
+        </div>
 
-        {/* Saludo */}
-        <motion.h1
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.08, duration: 0.6, ease: EASE }}
-          className="mt-6 text-4xl font-bold tracking-tight text-ink sm:text-5xl"
-        >
-          Hey, soy <span className="text-accent">Sergio</span>
-        </motion.h1>
+        {/* Saludo (sin animación de entrada: es lo primero que se debe ver) */}
+        <h1 className="mt-6 text-4xl font-bold tracking-tight text-ink sm:text-5xl">
+          Hey, soy <span className="text-accent">Sergio Dominici</span>
+        </h1>
 
         {/* Subtítulo */}
-        <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.16, duration: 0.6, ease: EASE }}
-          className="mt-5 text-lg leading-relaxed text-muted sm:text-xl"
-        >
+        <p className="mt-5 text-lg leading-relaxed text-muted sm:text-xl">
           Desarrollador web en Cúcuta, Colombia. Creo{" "}
           <strong className="font-semibold text-ink">tiendas online y páginas web</strong>{" "}
           rápidas, seguras y pensadas para{" "}
           <strong className="font-semibold text-ink">vender</strong>.
-        </motion.p>
+        </p>
 
         {/* Botones */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.24, duration: 0.6, ease: EASE }}
-          className="mt-8 flex flex-wrap items-center gap-3"
-        >
+        <div className="hero-in mt-8 flex flex-wrap items-center gap-3 [animation-delay:120ms]">
           <a
             href={whatsapp}
             target="_blank"
@@ -130,7 +98,7 @@ export function Hero({
             <InstagramIcon />
             Instagram
           </a>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

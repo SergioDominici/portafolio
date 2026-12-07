@@ -1,4 +1,3 @@
-
 import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
 import { Experience } from "@/components/experience";
@@ -6,15 +5,13 @@ import { Projects } from "@/components/projects";
 import { Technologies } from "@/components/technologies";
 import { About } from "@/components/about";
 import { Reveal } from "@/components/reveal";
+import { LINKS } from "@/lib/site";
 
-const WHATSAPP = "https://wa.me/573125009552";
-const INSTAGRAM = "https://www.instagram.com/_smdc1/";
-const EMAIL = "mailto:sergiodominici.work@gmail.com"; // ← cámbialo si usas otro correo
-const GITHUB = "https://github.com/SergioDominici"; // ← confirma tu usuario de GitHub
+const { whatsapp: WHATSAPP, instagram: INSTAGRAM, email: EMAIL, github: GITHUB } = LINKS;
 
 function MailIcon() {
   return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="m3 7 9 6 9-6" />
     </svg>
@@ -71,7 +68,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-3xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-muted sm:flex-row">
-          <span>© 2026 Sergio Dominici · Cúcuta, Colombia</span>
+          <span>© {new Date().getFullYear()} Sergio Dominici · Cúcuta, Colombia</span>
           <span className="flex items-center gap-4">
             <a href={GITHUB} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">GitHub</a>
             <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-ink">Instagram</a>

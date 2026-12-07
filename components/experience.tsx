@@ -6,22 +6,28 @@ import { SectionHeading } from "./section-heading";
 
 const ITEMS = [
   {
+    role: "Cofundador",
+    org: "Cumbre Cero · Plataforma de IA",
+    date: "2026",
+    desc: "Lanzamos una plataforma de IA conversacional que en mes y medio superó las 7.000 visitas diarias y los 3.000 usuarios registrados, en 6 idiomas. Trabajé en el sistema de generación de imágenes, que aumentó el tiempo en pantalla un 40%.",
+  },
+  {
     role: "Desarrollador Web",
     org: "Dominici Lencería · Freelance",
     date: "2025",
     desc: "Diseñé y desarrollé la tienda online completa: catálogo con variantes, carrito, pagos con Mercado Pago, cuentas de clientas, reseñas y panel de administración. Está en producción y en uso real.",
   },
   {
-    role: "Aprendiz autodidacta & proyectos propios",
+    role: "Desarrollador autodidacta",
     org: "Cúcuta, Colombia",
     date: "2024 — Actualidad",
-    desc: "Me formo por mi cuenta y practico construyendo proyectos con Next.js, React, TypeScript y Firebase. Busco mis primeros clientes para seguir creciendo y ganar experiencia real.",
+    desc: "Me formé por mi cuenta construyendo proyectos reales con Next.js, React, TypeScript y Firebase. Hoy creo tiendas online y páginas web para negocios que quieren vender más por internet.",
   },
 ];
 
 function BriefcaseIcon() {
   return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       <rect x="3" y="7" width="18" height="13" rx="2" />
       <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18" />
     </svg>

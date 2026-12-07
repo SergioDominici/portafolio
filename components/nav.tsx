@@ -16,7 +16,11 @@ export function Nav() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 24);
+      // Arriba del todo no hay sección activa.
+      if (window.scrollY < 200) setActive("");
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
 
@@ -40,9 +44,10 @@ export function Nav() {
   }, []);
 
   return (
-    <div className="fixed inset-x-0 top-4 z-50 flex justify-center px-3">
+    <div className="fixed inset-x-0 top-4 z-50 flex justify-center px-2 sm:px-3">
       <nav
-        className={`flex items-center gap-0.5 rounded-full p-1 transition-all duration-300 sm:gap-1 ${
+        aria-label="Secciones"
+        className={`flex max-w-full items-center gap-0 overflow-x-auto rounded-full p-1 transition-all duration-300 [scrollbar-width:none] sm:gap-1 ${
           scrolled
             ? "border border-line bg-bg2/80 shadow-lg shadow-black/25 backdrop-blur-xl"
             : "border border-transparent bg-transparent"
@@ -54,7 +59,8 @@ export function Nav() {
             <a
               key={l.id}
               href={`#${l.id}`}
-              className={`relative whitespace-nowrap rounded-full px-2.5 py-1.5 text-[13px] transition-colors sm:px-4 sm:text-sm ${
+              aria-current={isActive ? "true" : undefined}
+              className={`relative shrink-0 whitespace-nowrap rounded-full px-2 py-1.5 text-[12.5px] transition-colors min-[400px]:px-2.5 min-[400px]:text-[13px] sm:px-4 sm:text-sm ${
                 isActive ? "text-accent" : "text-muted hover:text-ink"
               }`}
             >
@@ -69,7 +75,7 @@ export function Nav() {
             </a>
           );
         })}
-        <span className="mx-1 h-5 w-px bg-line" />
+        <span aria-hidden className="mx-0.5 h-5 w-px shrink-0 bg-line sm:mx-1" />
         <ThemeToggle />
       </nav>
     </div>

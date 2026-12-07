@@ -8,7 +8,7 @@ const s = 15;
 export const TECH: Record<string, Tech> = {
   "Next.js": {
     name: "Next.js",
-    color: "#ffffff",
+    color: "var(--ink)",
     icon: (
       <svg width={s} height={s} viewBox="0 0 24 24" aria-hidden>
         <circle cx="12" cy="12" r="11" fill="currentColor" />
@@ -80,7 +80,7 @@ export const TECH: Record<string, Tech> = {
   },
   Vercel: {
     name: "Vercel",
-    color: "#ffffff",
+    color: "var(--ink)",
     icon: (
       <svg width={s} height={s} viewBox="0 0 24 24" aria-hidden>
         <path d="M12 3l10 18H2L12 3Z" fill="currentColor" />

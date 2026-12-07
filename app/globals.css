@@ -11,7 +11,7 @@
   --line2: #34343d;
   --ink: #f4f4f6;
   --muted: #b3b3bd;
-  --faint: #74747f;
+  --faint: #80808b;
   --accent: #b478ff;   /* morado (más vivo para resaltar en negro) */
   --accent-2: #f43f5e; /* rojo */
   --green: #34d399;
@@ -25,7 +25,7 @@
   --line2: #d5d5cf;
   --ink: #16161a;
   --muted: #56565f;
-  --faint: #8a8a93;
+  --faint: #6b6b74;
   --accent: #8b2fd6;
   --accent-2: #e11d48;
   --green: #0ea371;
@@ -48,7 +48,8 @@
   --font-mono: var(--font-geist-mono);
 }
 
-html {
+/* Scroll suave nativo solo si Lenis no está activo (evita doble suavizado) */
+html:not(.lenis) {
   scroll-behavior: smooth;
 }
 body {
@@ -67,25 +68,6 @@ body {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
   border-radius: 6px;
-}
-
-/* Resplandor muy sutil detrás del hero (morado → rojo) */
-.hero-glow {
-  background:
-    radial-gradient(46% 42% at 34% 0%, color-mix(in oklab, var(--accent) 10%, transparent), transparent 68%),
-    radial-gradient(40% 38% at 70% 2%, color-mix(in oklab, var(--accent-2) 7%, transparent), transparent 70%);
-}
-
-/* Gradiente de marca (morado → rojo) */
-.text-brand {
-  background: linear-gradient(100deg, var(--accent), var(--accent-2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.btn-brand {
-  background: linear-gradient(100deg, var(--accent), var(--accent-2));
-  color: #fff;
 }
 
 /* Cuadrícula técnica muy tenue */
@@ -110,11 +92,13 @@ body {
   border: 3px solid var(--bg);
 }
 
-@keyframes wave {
-  0%, 60%, 100% { transform: rotate(0deg); }
-  15% { transform: rotate(16deg); }
-  30% { transform: rotate(-8deg); }
-  45% { transform: rotate(14deg); }
+/* Entrada del hero con CSS: corre antes de que cargue el JavaScript */
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.hero-in {
+  animation: hero-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {

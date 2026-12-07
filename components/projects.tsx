@@ -8,7 +8,7 @@ import { PROJECTS, type Project } from "@/lib/projects";
 
 function RocketIcon() {
   return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       <path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2 0-2.8a2 2 0 0 0-3 -.2Z" />
       <path d="M12 15l-3-3a11 11 0 0 1 5-8c2.5-1.5 6-1.5 6-1.5s0 3.5-1.5 6a11 11 0 0 1-8 5Z" />
       <path d="M9 12H4s.5-2.8 2-4c1.2-1 3-1 3-1M12 15v5s2.8-.5 4-2c1-1.2 1-3 1-3" />
@@ -17,7 +17,7 @@ function RocketIcon() {
 }
 function ExternalIcon() {
   return (
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       <path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
     </svg>
   );
