@@ -6,15 +6,6 @@ import { SectionHeading } from "./section-heading";
 import { TechBadge } from "./badge";
 import { PROJECTS, type Project } from "@/lib/projects";
 
-function RocketIcon() {
-  return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-      <path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2 0-2.8a2 2 0 0 0-3 -.2Z" />
-      <path d="M12 15l-3-3a11 11 0 0 1 5-8c2.5-1.5 6-1.5 6-1.5s0 3.5-1.5 6a11 11 0 0 1-8 5Z" />
-      <path d="M9 12H4s.5-2.8 2-4c1.2-1 3-1 3-1M12 15v5s2.8-.5 4-2c1-1.2 1-3 1-3" />
-    </svg>
-  );
-}
 function ExternalIcon() {
   return (
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -26,7 +17,7 @@ function ExternalIcon() {
 export function Projects({ whatsapp }: { whatsapp: string }) {
   return (
     <section id="proyectos" className="mx-auto max-w-3xl px-6 py-16 scroll-mt-24">
-      <SectionHeading icon={<RocketIcon />}>Proyectos</SectionHeading>
+      <SectionHeading>Proyectos</SectionHeading>
 
       <div className="flex flex-col gap-8">
         {PROJECTS.map((p, i) => (
@@ -111,9 +102,6 @@ function NextCard({ whatsapp }: { whatsapp: string }) {
       viewport={viewportOnce}
       className="group flex flex-col items-start gap-3 rounded-2xl border border-dashed border-line2 bg-bg2/40 p-7 transition-colors hover:border-accent/60 hover:bg-bg2"
     >
-      <span className="grid size-10 place-items-center rounded-xl border border-line bg-bg text-accent transition-transform group-hover:-translate-y-0.5">
-        <ExternalIcon />
-      </span>
       <h3 className="text-lg font-semibold text-ink">¿Tu proyecto aquí?</h3>
       <p className="text-[15px] leading-relaxed text-muted">
         Cuéntame tu idea por WhatsApp y la convierto en una tienda o página que

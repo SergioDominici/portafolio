@@ -42,6 +42,14 @@ export function Hero({
       <div className="relative mx-auto max-w-3xl px-6 pb-14 pt-24 sm:pt-28">
         {/* Disponibilidad */}
         <div className="hero-in flex items-center gap-4">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/sergio.webp"
+            alt="Foto de Sergio Dominici"
+            width={64}
+            height={64}
+            className="size-16 rounded-full border-2 border-line2 object-cover"
+          />
           <a
             href={whatsapp}
             target="_blank"

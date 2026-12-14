@@ -1,13 +1,6 @@
 import { Reveal } from "./reveal";
 import { SectionHeading } from "./section-heading";
 
-function WrenchIcon() {
-  return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-      <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5 2.5-2.5Z" />
-    </svg>
-  );
-}
 
 // Problema real → cómo lo resuelvo.
 const ITEMS = [
@@ -46,18 +39,17 @@ const ITEMS = [
 export function Solutions() {
   return (
     <section id="soluciones" className="mx-auto max-w-3xl px-6 py-16 scroll-mt-24">
-      <SectionHeading icon={<WrenchIcon />}>Problemas que resuelvo</SectionHeading>
+      <SectionHeading>Problemas que resuelvo</SectionHeading>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="divide-y divide-line border-y border-line">
         {ITEMS.map((it, i) => (
           <Reveal
             key={it.problem}
-            delay={i * 0.05}
-            className="rounded-2xl border border-line bg-bg2 p-5 transition-colors hover:border-line2"
+            delay={i * 0.04}
+            className="py-5 md:grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-8"
           >
-            <p className="text-[15px] font-semibold text-ink">{it.problem}</p>
-            <p className="mt-2 text-sm leading-relaxed text-muted">
-              <span className="font-medium text-accent">Cómo lo resuelvo: </span>
+            <p className="font-semibold leading-snug text-ink">{it.problem}</p>
+            <p className="mt-1.5 text-[15px] leading-relaxed text-muted md:mt-0">
               {it.solution}
             </p>
           </Reveal>

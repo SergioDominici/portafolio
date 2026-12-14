@@ -5,20 +5,12 @@ import { fadeUp, stagger, viewportOnce } from "@/lib/motion";
 import { SectionHeading } from "./section-heading";
 import { TECH } from "./tech-logos";
 
-function StackIcon() {
-  return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-      <path d="m12 3 9 5-9 5-9-5 9-5Z" />
-      <path d="m3 13 9 5 9-5" />
-    </svg>
-  );
-}
 
 export function Technologies() {
   const list = Object.values(TECH).filter((t) => t.name !== "VPS");
   return (
     <section id="tecnologias" className="mx-auto max-w-3xl px-6 py-16 scroll-mt-24">
-      <SectionHeading icon={<StackIcon />}>Tecnologías</SectionHeading>
+      <SectionHeading>Tecnologías</SectionHeading>
 
       <motion.ul
         variants={stagger}
