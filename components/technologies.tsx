@@ -15,7 +15,7 @@ function StackIcon() {
 }
 
 export function Technologies() {
-  const list = Object.values(TECH);
+  const list = Object.values(TECH).filter((t) => t.name !== "VPS");
   return (
     <section id="tecnologias" className="mx-auto max-w-3xl px-6 py-16 scroll-mt-24">
       <SectionHeading icon={<StackIcon />}>Tecnologías</SectionHeading>

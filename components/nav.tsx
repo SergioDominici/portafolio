@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { ThemeToggle } from "./theme-toggle";
 
 const LINKS = [
+  { id: "soluciones", label: "Soluciones" },
   { id: "experiencia", label: "Experiencia" },
   { id: "proyectos", label: "Proyectos" },
   { id: "sobre-mi", label: "Sobre mí" },

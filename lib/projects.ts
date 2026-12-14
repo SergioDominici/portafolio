@@ -17,19 +17,10 @@ export const PROJECTS: Project[] = [
     slug: "dominici-lenceria",
     name: "Dominici Lencería",
     description:
-      "Tienda online completa para una marca de lencería en Cúcuta. Catálogo con variantes y colores, carrito, pagos con Mercado Pago, cuentas de clientas, reseñas verificadas y un panel de administración para gestionar todo sin tocar código.",
+      "El problema: el negocio de mi familia necesitaba vender por internet y manejar su tienda sin depender de un programador. La solución: construí una tienda online completa, hoy en producción y recibiendo pagos reales. Tiene catálogo con tallas y colores, carrito, pagos con Mercado Pago, cuentas de clientas, reseñas verificadas y un panel de administración para gestionar productos y pedidos sin tocar código.",
     cover: "/shots/desktop-home.webp",
     url: "https://www.dominicilenceria.com",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Firebase", "Mercado Pago"],
-  },
-  {
-    slug: "cumbre-cero",
-    name: "Cumbre Cero",
-    description:
-      "Plataforma de IA conversacional que en mes y medio escaló a más de 7.000 visitas diarias y 3.000 usuarios registrados, en 6 idiomas. Como cofundador fui parte del sistema de generación de imágenes, que subió el tiempo en pantalla un 40%.",
-    cover: "/shots/cumbre-cero.webp",
-    url: "https://cumbrecero.online/",
-    stack: ["Next.js", "TypeScript", "Node.js", "IA", "VPS"],
   },
   // 👉 Próximos proyectos: copia el bloque de arriba y cambia los datos.
 ];

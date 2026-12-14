@@ -10,7 +10,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 const TITLE = "Sergio Dominici — Desarrollador Web en Cúcuta";
 const DESCRIPTION =
-  "Desarrollador web en Cúcuta, Colombia. Creo tiendas online y páginas rápidas, seguras y pensadas para vender. Creador de Dominici Lencería y cofundador de Cumbre Cero.";
+  "Desarrollador web y aprendiz SENA de Análisis y Desarrollo de Software en Cúcuta, Colombia. Resuelvo problemas con tecnología: tiendas online, automatizaciones y soporte técnico. Creador de la tienda online Dominici Lencería.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

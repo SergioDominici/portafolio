@@ -52,7 +52,7 @@ export function Hero({
               <span className="absolute size-2 animate-ping rounded-full bg-accent/60" />
               <span className="size-1.5 rounded-full bg-accent" />
             </span>
-            Disponible para trabajar
+            Disponible · contrato de aprendizaje y proyectos
           </a>
         </div>
 
@@ -63,10 +63,11 @@ export function Hero({
 
         {/* Subtítulo */}
         <p className="mt-5 text-lg leading-relaxed text-muted sm:text-xl">
-          Desarrollador web en Cúcuta, Colombia. Creo{" "}
-          <strong className="font-semibold text-ink">tiendas online y páginas web</strong>{" "}
-          rápidas, seguras y pensadas para{" "}
-          <strong className="font-semibold text-ink">vender</strong>.
+          Desarrollador web y aprendiz de Análisis y Desarrollo de Software
+          (SENA) en Cúcuta, Colombia.{" "}
+          <strong className="font-semibold text-ink">Resuelvo problemas con tecnología</strong>:
+          tiendas online que venden, tareas repetitivas que se automatizan y
+          fallas técnicas que se arreglan.
         </p>
 
         {/* Botones */}

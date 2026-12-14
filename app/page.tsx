@@ -1,6 +1,7 @@
 import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
 import { Experience } from "@/components/experience";
+import { Solutions } from "@/components/solutions";
 import { Projects } from "@/components/projects";
 import { Technologies } from "@/components/technologies";
 import { About } from "@/components/about";
@@ -30,6 +31,7 @@ export default function Home() {
     <main className="relative">
       <Nav />
       <Hero whatsapp={WHATSAPP} github={GITHUB} instagram={INSTAGRAM} />
+      <Solutions />
       <Experience />
       <Projects whatsapp={WHATSAPP} />
       <Technologies />
@@ -60,6 +62,14 @@ export default function Home() {
             >
               <MailIcon />
               Enviar correo
+            </a>
+            <a
+              href="/Sergio-Dominici-CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-line bg-bg px-5 py-3 text-sm font-medium text-ink transition-colors hover:border-line2 hover:bg-bg3"
+            >
+              Descargar hoja de vida
             </a>
           </div>
         </Reveal>

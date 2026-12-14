@@ -32,12 +32,17 @@ export function About() {
           <a href="https://www.dominicilenceria.com" target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-accent/30 underline-offset-4 hover:decoration-accent">
             Dominici Lencería
           </a>
-          , una tienda online real y en producción, y fui cofundador de{" "}
-          <a href="https://cumbrecero.online/" target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-accent/30 underline-offset-4 hover:decoration-accent">
-            Cumbre Cero
-          </a>
-          , una plataforma de IA que llegó a más de 7.000 visitas diarias. Hoy
-          ayudo a negocios a vender más con su propia tienda o página web.
+          , la tienda online del negocio de mi familia, que está en producción
+          y recibe pagos reales. También trabajé en soporte técnico, resolviendo
+          los problemas de los clientes de una plataforma de streaming.
+        </p>
+        <p>
+          Estudio el <span className="text-ink">Tecnólogo en Análisis y Desarrollo
+          de Software del SENA</span> y soy bachiller técnico en sistemas. Programo
+          a diario con herramientas de inteligencia artificial, aprendo rápido y
+          me gusta entender el problema antes de escribir código. Estoy abierto a
+          un <span className="text-ink">contrato de aprendizaje</span> y a proyectos
+          para negocios.
         </p>
       </Reveal>
     </section>

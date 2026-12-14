@@ -6,22 +6,28 @@ import { SectionHeading } from "./section-heading";
 
 const ITEMS = [
   {
-    role: "Cofundador",
-    org: "Cumbre Cero · Plataforma de IA",
-    date: "2026",
-    desc: "Lanzamos una plataforma de IA conversacional que en mes y medio superó las 7.000 visitas diarias y los 3.000 usuarios registrados, en 6 idiomas. Trabajé en el sistema de generación de imágenes, que aumentó el tiempo en pantalla un 40%.",
+    role: "Soporte técnico",
+    org: "Rendaz · Plataforma de venta de cuentas de streaming",
+    date: "Ago 2026 — Nov 2026",
+    desc: "Atendí y resolví los problemas técnicos de los clientes revendedores de la plataforma: diagnosticaba la falla, explicaba la solución paso a paso y hacía seguimiento hasta que quedara funcionando.",
   },
   {
     role: "Desarrollador Web",
-    org: "Dominici Lencería · Freelance",
-    date: "2025",
-    desc: "Diseñé y desarrollé la tienda online completa: catálogo con variantes, carrito, pagos con Mercado Pago, cuentas de clientas, reseñas y panel de administración. Está en producción y en uso real.",
+    org: "Dominici Lencería · Negocio familiar",
+    date: "Ene 2026 — Actualidad",
+    desc: "Diseñé y desarrollé la tienda online completa para que el negocio venda por internet: catálogo con variantes, carrito, pagos con Mercado Pago, cuentas de clientas, reseñas y panel de administración. Está en producción y recibe pagos reales.",
+  },
+  {
+    role: "Tecnólogo en Análisis y Desarrollo de Software",
+    org: "SENA · Formación virtual",
+    date: "2026 — 2028",
+    desc: "En etapa lectiva. Aprendo análisis de requisitos, bases de datos, desarrollo de software y buenas prácticas. Abierto a contrato de aprendizaje.",
   },
   {
     role: "Desarrollador autodidacta",
     org: "Cúcuta, Colombia",
     date: "2024 — Actualidad",
-    desc: "Me formé por mi cuenta construyendo proyectos reales con Next.js, React, TypeScript y Firebase. Hoy creo tiendas online y páginas web para negocios que quieren vender más por internet.",
+    desc: "Me formé por mi cuenta construyendo proyectos reales con Next.js, React, TypeScript y Firebase. Programo a diario con herramientas de inteligencia artificial, lo que me permite resolver problemas y entregar más rápido. Bachiller técnico en sistemas.",
   },
 ];
 
