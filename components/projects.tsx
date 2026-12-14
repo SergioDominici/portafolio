@@ -55,13 +55,17 @@ function ProjectCard({ p, index }: { p: Project; index: number }) {
         rel="noopener noreferrer"
         className="relative block aspect-video overflow-hidden border-b border-line md:order-2 md:aspect-auto md:border-b-0 md:border-l"
       >
-        <img
-          src={p.cover}
-          alt={p.name}
-          loading="lazy"
-          decoding="async"
-          className="size-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
-        />
+        <picture>
+          {/* En md+ la captura ocupa una columna vertical; abajo de md, una franja horizontal */}
+          <source media="(min-width: 768px)" srcSet={p.cover} />
+          <img
+            src={p.coverWide ?? p.cover}
+            alt={p.name}
+            loading="lazy"
+            decoding="async"
+            className="size-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+          />
+        </picture>
         <span className="absolute inset-0 bg-gradient-to-t from-bg2/40 to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
       </a>
 

@@ -15,7 +15,7 @@ const ITEMS = [
     role: "Desarrollador Web",
     org: "Dominici Lencería · Negocio familiar",
     date: "Ene 2026 — Actualidad",
-    desc: "Diseñé y desarrollé la tienda online completa para que el negocio venda por internet: catálogo con variantes, carrito, pagos con Mercado Pago, cuentas de clientas, reseñas y panel de administración. Está en producción y recibe pagos reales.",
+    desc: "Diseñé y desarrollé la tienda online completa para que el negocio venda por internet: catálogo con filtros y variantes, carrito, 4 formas de pago (Mercado Pago, PSE, Bre-B y Addi), cuentas de clientas con seguimiento de pedidos, reseñas y panel de administración. Le sumé seguridad (anti-bots, reglas de base de datos), SEO local y analítica. Está en producción y recibe pagos reales.",
   },
   {
     role: "Tecnólogo en Análisis y Desarrollo de Software",
